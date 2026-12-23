@@ -1,0 +1,6 @@
+# Files that macOS and Windows leave in every folder.
+# The Unity rules are in the .gitignore inside the Unity project folder.
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
